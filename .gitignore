@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+rotation_quant_experiment/results/
+.claude/
